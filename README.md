@@ -518,6 +518,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/iamsaksham1/DSA-Practice/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/0856-score-of-parentheses) |
+| [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/iamsaksham1/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/iamsaksham1/DSA-Practice/tree/master/1019-next-greater-node-in-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -572,6 +573,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/iamsaksham1/DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/iamsaksham1/DSA-Practice/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -676,6 +678,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/iamsaksham1/DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -683,6 +686,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0094-binary-tree-inorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
+| [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/iamsaksham1/DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -725,4 +729,8 @@ Solutions are added regularly as I progress through LeetCode.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/iamsaksham1/DSA-Practice/tree/master/0005-longest-palindromic-substring) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 <!---LeetCode Topics End-->
