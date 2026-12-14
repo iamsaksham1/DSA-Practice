@@ -304,6 +304,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0125-valid-palindrome](https://github.com/iamsaksham1/DSA-Practice/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/iamsaksham1/DSA-Practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/iamsaksham1/DSA-Practice/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/iamsaksham1/DSA-Practice/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0345-reverse-vowels-of-a-string) |
@@ -587,6 +588,7 @@ Solutions are added regularly as I progress through LeetCode.
 | ------- |
 | [0022-generate-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/iamsaksham1/DSA-Practice/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [1096-brace-expansion-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Depth-First Search
@@ -602,6 +604,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
@@ -721,6 +724,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
@@ -739,6 +743,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/iamsaksham1/DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Floyd's Cycle Finding Algorithm
