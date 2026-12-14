@@ -606,6 +606,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0226-invert-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/iamsaksham1/DSA-Practice/tree/master/0404-sum-of-left-leaves) |
+| [0543-diameter-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
@@ -728,6 +729,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0226-invert-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/iamsaksham1/DSA-Practice/tree/master/0404-sum-of-left-leaves) |
+| [0543-diameter-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
@@ -748,6 +750,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0226-invert-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/iamsaksham1/DSA-Practice/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/iamsaksham1/DSA-Practice/tree/master/0404-sum-of-left-leaves) |
+| [0543-diameter-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/iamsaksham1/DSA-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Floyd's Cycle Finding Algorithm
@@ -798,4 +801,8 @@ Solutions are added regularly as I progress through LeetCode.
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
