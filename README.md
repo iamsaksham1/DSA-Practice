@@ -598,6 +598,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0104-maximum-depth-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -612,6 +613,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0101-symmetric-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/0112-path-sum) |
 | [1096-brace-expansion-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [3310-remove-methods-from-project](https://github.com/iamsaksham1/DSA-Practice/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/iamsaksham1/DSA-Practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -713,6 +715,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -729,6 +732,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0112-path-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
