@@ -125,6 +125,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/iamsaksham1/DSA-Practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
+| [3206-alternating-groups-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3206-alternating-groups-i) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/iamsaksham1/DSA-Practice/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/iamsaksham1/DSA-Practice/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/iamsaksham1/DSA-Practice/tree/master/3483-unique-3-digit-even-numbers) |
@@ -528,6 +529,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/iamsaksham1/DSA-Practice/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/iamsaksham1/DSA-Practice/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
+| [3206-alternating-groups-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3206-alternating-groups-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/iamsaksham1/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Prefix Sum
 |  |
