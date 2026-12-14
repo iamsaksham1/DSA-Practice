@@ -107,6 +107,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1563-stone-game-v](https://github.com/iamsaksham1/DSA-Practice/tree/master/1563-stone-game-v) |
 | [1598-crawler-log-folder](https://github.com/iamsaksham1/DSA-Practice/tree/master/1598-crawler-log-folder) |
+| [1652-defuse-the-bomb](https://github.com/iamsaksham1/DSA-Practice/tree/master/1652-defuse-the-bomb) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/iamsaksham1/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -496,6 +497,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0643-maximum-average-subarray-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/iamsaksham1/DSA-Practice/tree/master/1004-max-consecutive-ones-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1652-defuse-the-bomb](https://github.com/iamsaksham1/DSA-Practice/tree/master/1652-defuse-the-bomb) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/iamsaksham1/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/iamsaksham1/DSA-Practice/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
