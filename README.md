@@ -159,6 +159,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0345-reverse-vowels-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/iamsaksham1/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0844-backspace-string-compare](https://github.com/iamsaksham1/DSA-Practice/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/iamsaksham1/DSA-Practice/tree/master/0876-middle-of-the-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/iamsaksham1/DSA-Practice/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/iamsaksham1/DSA-Practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -305,6 +306,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0387-first-unique-character-in-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/iamsaksham1/DSA-Practice/tree/master/0389-find-the-difference) |
 | [0678-valid-parenthesis-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
+| [0844-backspace-string-compare](https://github.com/iamsaksham1/DSA-Practice/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/iamsaksham1/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/0940-distinct-subsequences-ii) |
@@ -390,6 +392,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0067-add-binary](https://github.com/iamsaksham1/DSA-Practice/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/iamsaksham1/DSA-Practice/tree/master/0844-backspace-string-compare) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -513,6 +516,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0678-valid-parenthesis-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/iamsaksham1/DSA-Practice/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/iamsaksham1/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1019-next-greater-node-in-linked-list](https://github.com/iamsaksham1/DSA-Practice/tree/master/1019-next-greater-node-in-linked-list) |
