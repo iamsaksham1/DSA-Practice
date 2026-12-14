@@ -88,6 +88,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0496-next-greater-element-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/iamsaksham1/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/iamsaksham1/DSA-Practice/tree/master/0705-design-hashset) |
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/iamsaksham1/DSA-Practice/tree/master/0746-min-cost-climbing-stairs) |
@@ -387,6 +388,7 @@ Solutions are added regularly as I progress through LeetCode.
 | ------- |
 | [0054-spiral-matrix](https://github.com/iamsaksham1/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/iamsaksham1/DSA-Practice/tree/master/0067-add-binary) |
+| [0682-baseball-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/3498-reverse-degree-of-a-string) |
@@ -509,6 +511,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0678-valid-parenthesis-string) |
+| [0682-baseball-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [0856-score-of-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/iamsaksham1/DSA-Practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
