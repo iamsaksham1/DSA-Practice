@@ -104,6 +104,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1563-stone-game-v](https://github.com/iamsaksham1/DSA-Practice/tree/master/1563-stone-game-v) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/iamsaksham1/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/iamsaksham1/DSA-Practice/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/iamsaksham1/DSA-Practice/tree/master/2029-stone-game-ix) |
@@ -341,6 +342,7 @@ Solutions are added regularly as I progress through LeetCode.
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/iamsaksham1/DSA-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/0387-first-unique-character-in-a-string) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Counting
 |  |
 | ------- |
@@ -396,6 +398,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [0682-baseball-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/iamsaksham1/DSA-Practice/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/iamsaksham1/DSA-Practice/tree/master/0844-backspace-string-compare) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -532,6 +535,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/iamsaksham1/DSA-Practice/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/iamsaksham1/DSA-Practice/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Interactive
 |  |
 | ------- |
