@@ -591,6 +591,7 @@ Solutions are added regularly as I progress through LeetCode.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -601,6 +602,7 @@ Solutions are added regularly as I progress through LeetCode.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0100-same-tree) |
 | [1096-brace-expansion-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/1096-brace-expansion-ii) |
 | [3310-remove-methods-from-project](https://github.com/iamsaksham1/DSA-Practice/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/iamsaksham1/DSA-Practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -696,6 +698,7 @@ Solutions are added regularly as I progress through LeetCode.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -706,6 +709,7 @@ Solutions are added regularly as I progress through LeetCode.
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/iamsaksham1/DSA-Practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0897-increasing-order-search-tree](https://github.com/iamsaksham1/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
