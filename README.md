@@ -355,6 +355,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/iamsaksham1/DSA-Practice/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3174-clear-digits](https://github.com/iamsaksham1/DSA-Practice/tree/master/3174-clear-digits) |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/iamsaksham1/DSA-Practice/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/iamsaksham1/DSA-Practice/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/3498-reverse-degree-of-a-string) |
@@ -530,6 +531,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/iamsaksham1/DSA-Practice/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3095-shortest-subarray-with-or-at-least-k-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3095-shortest-subarray-with-or-at-least-k-i) |
 | [3206-alternating-groups-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3206-alternating-groups-i) |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/iamsaksham1/DSA-Practice/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/iamsaksham1/DSA-Practice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Prefix Sum
 |  |
