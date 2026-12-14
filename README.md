@@ -103,6 +103,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/iamsaksham1/DSA-Practice/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/iamsaksham1/DSA-Practice/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1563-stone-game-v](https://github.com/iamsaksham1/DSA-Practice/tree/master/1563-stone-game-v) |
+| [1598-crawler-log-folder](https://github.com/iamsaksham1/DSA-Practice/tree/master/1598-crawler-log-folder) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/iamsaksham1/DSA-Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -319,6 +320,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/iamsaksham1/DSA-Practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1544-make-the-string-great](https://github.com/iamsaksham1/DSA-Practice/tree/master/1544-make-the-string-great) |
+| [1598-crawler-log-folder](https://github.com/iamsaksham1/DSA-Practice/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/iamsaksham1/DSA-Practice/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/iamsaksham1/DSA-Practice/tree/master/1927-sum-game) |
@@ -534,6 +536,7 @@ Solutions are added regularly as I progress through LeetCode.
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/iamsaksham1/DSA-Practice/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/iamsaksham1/DSA-Practice/tree/master/1544-make-the-string-great) |
+| [1598-crawler-log-folder](https://github.com/iamsaksham1/DSA-Practice/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/iamsaksham1/DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/iamsaksham1/DSA-Practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Interactive
